@@ -1,0 +1,13 @@
+product_id,name,brand,category,price,sizes,in_stock,description
+P001,AeroRun Running Shoes,Stride,shoes,2999,7|8|9|10,true,Lightweight breathable running shoes with cushioned sole
+P002,TrailGrip Hiking Shoes,Peak,shoes,4499,8|9|10,true,Water resistant hiking shoes with strong grip
+P003,City Walk Sneakers,Stride,shoes,1999,6|7|8,true,Casual everyday sneakers for walking
+P004,Sprint Pro Running Shoes,Bolt,shoes,5999,8|9,false,Responsive racing shoes for speed training
+P005,Cotton Crew T-Shirt,Urban,t-shirts,599,S|M|L|XL,true,Soft cotton round neck t-shirt for daily wear
+P006,DryFit Training T-Shirt,Bolt,t-shirts,899,M|L|XL,true,Moisture wicking gym t-shirt for workouts
+P007,Classic Polo T-Shirt,Urban,t-shirts,1199,S|M|L,true,Smart casual polo for office and outings
+P008,Slim Fit Jeans,Denim Co,jeans,1799,30|32|34,true,Stretch denim slim fit jeans in dark blue
+P009,Relaxed Fit Jeans,Denim Co,jeans,2199,32|34|36,true,Comfortable relaxed jeans in light wash
+P010,Rain Shield Jacket,Peak,jackets,2499,M|L|XL,true,Packable waterproof jacket for monsoon commuting
+P011,Winter Fleece Jacket,Urban,jackets,1899,S|M|L,true,Warm fleece jacket for cool evenings
+P012,Running Shorts,Bolt,shorts,799,S|M|L,true,Light running shorts with zip pocket
